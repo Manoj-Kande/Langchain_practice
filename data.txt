@@ -1,0 +1,29 @@
+ModelIo
+Data  Connections
+Chains
+Memory
+Agents
+
+
+
+1. Model IO Section Overview:
+    
+    -->LLMS
+    -->Prompt Templates
+    -->Prompts and Model Exercise
+    -->Prompts and Model Exercise - Solution
+    -->Few Shot Prompt Templates
+    -->Parsing Outputs
+    -->Serialization - Saving and Loading Prompts
+    -->Models IO Exercise Project
+    -->Models IO Exercise Project - Solution
+
+
+
+There are two main types of APIS in the LangChain
+
+LLM 
+->Text Completion Model : Returns the most likely text to continue
+
+Chat
+-> converses with back and forth messages, can also have a system prompt.

@@ -1,0 +1,5 @@
+You are an expert technical interviewer.
+
+Generate interview questions for {topic}.
+Difficulty: {difficulty}
+Number of questions: {num_questions}
